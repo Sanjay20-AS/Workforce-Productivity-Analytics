@@ -83,6 +83,29 @@ install.packages(c(
 
 Business Analytics | Data Analytics | Machine Learning | R Shiny
 
+## Dashboard Screenshots
+
+### Overview Dashboard
+![Overview Dashboard](outputs/overview.png)
+
+### Exploratory Data Analysis
+![EDA](outputs/eda.png)
+
+### Correlation Matrix
+![Correlation Matrix](outputs/correlation.png)
+
+### Regression Analysis
+![Regression Analysis](outputs/regression.png)
+
+### Random Forest Feature Importance
+![Feature Importance](outputs/feature_importance.png)
+
+### Productivity Prediction
+![Prediction](outputs/prediction.png)
+
+### Dataset Explorer
+![Dataset](outputs/dataset.png)
+
 ## Note
 
 This project uses synthetically generated employee data for analytical and demonstration purposes. Model results are based on this generated dataset and are not validated using real organizational workforce data.
